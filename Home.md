@@ -1,5 +1,6 @@
 ```mermaid
     classDiagram
+    direction LR 
     class RestFulAPIRequest {
         requestType: String
         buildResponse(): void
