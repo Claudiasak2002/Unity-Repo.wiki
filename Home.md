@@ -1,6 +1,7 @@
 ```mermaid
     classDiagram
     class A{
+men
     }
     class B {
     }
