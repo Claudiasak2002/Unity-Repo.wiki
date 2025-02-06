@@ -3,8 +3,8 @@
     class A{
 men
 
-great
     }
+hi
     class B {
     }
     class C {
