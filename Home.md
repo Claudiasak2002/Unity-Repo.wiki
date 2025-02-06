@@ -1,6 +1,16 @@
 ```mermaid
-    participant Alice
-    participant Bob
-    Bob->>Alice: Hi Alice
-    Alice->>Bob: Hi Bob
+    classDiagram
+    class A {
+    }
+    class B {
+    }
+    class C {
+    }
+    class D {
+    }
+    
+    A <|-- B
+    A <|-- C
+    B --> D
+    C --> D
 ```
