@@ -5,9 +5,11 @@
         buildResponse(): void
     }
     
-    class B {
-        +attributeB: float
-        +calculate(): int
+    class ConfigRequest {
+        features: List<String>
+        team: Team
+        people: People
+        buildResponse():Void
     }
     
     class C {
