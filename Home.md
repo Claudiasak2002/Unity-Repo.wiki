@@ -45,8 +45,8 @@ Person(...)
 
     
     RestFulAPIRequest <|-- ConfigRequest
-    Team --> ConfigRequest
-    ConfigRequest <-- People
+    Team <.. ConfigRequest
+    ConfigRequest ..> People
     People --|> ArrayList
-    People --> Person
+    People ..> Person
 ```
