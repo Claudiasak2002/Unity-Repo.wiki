@@ -12,9 +12,12 @@
         buildResponse():Void
     }
     
-    class C {
-        +attributeC: string
-        +process(): void
+    class Team {
+        name: String
+number: String
+mission: String
+Team()
+
     }
     
     class D {
