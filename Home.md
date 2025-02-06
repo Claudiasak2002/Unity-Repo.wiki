@@ -20,10 +20,29 @@ Team()
 
     }
     
-    class D {
-        +value: double
-        +display(): void
+    class People {
+People()
+Person1()
+Person2()
+Person3()
+Person4()
     }
+
+    class ArrayList {
+
+    }
+
+    class ArrayList {
+name: String
+netid: String
+hometown: String
+biography: String
+Person(...)
+
+
+    }
+
+
     
     A <|-- B
     A <|-- C
