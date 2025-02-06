@@ -1,15 +1,23 @@
 ```mermaid
-    classDiagram
-    class A{
-men
-
+    class A {
+        +id: int
+        +name: string
+        +printInfo(): void
     }
-hi
+    
     class B {
+        +attributeB: float
+        +calculate(): int
     }
+    
     class C {
+        +attributeC: string
+        +process(): void
     }
+    
     class D {
+        +value: double
+        +display(): void
     }
     
     A <|-- B
