@@ -1,6 +1,6 @@
 ```mermaid
     classDiagram
-    class RestfulAPIRequest {
+    class A{
     }
     class B {
     }
