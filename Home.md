@@ -1,6 +1,9 @@
 ```mermaid
 graph TD;
-    A-->B;
+    RestfulAPIRequest
+requestType:String
+
+-->B;
     A-->C;
     B-->D;
     C-->D;
