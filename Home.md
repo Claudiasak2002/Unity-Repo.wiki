@@ -1,22 +1,8 @@
-Welcome to the Unity-Repo wiki!
-```mermaid
-graph TD;
-    class User {
-        - username: String
-        - email: String
-        + createRepository()
-        + forkRepository()
-        + createPullRequest()
-        + openIssue()
-    }
-    
-    class Repository {
-        - name: String
-        - owner: User
-        - branches: List<Branch>
-        - issues: List<Issue>
-        - pullRequests: List<PullRequest>
-        + createBranch()
-        + mergeBranch()
-    }
-'''
+|
+ +-- UML
+ |    |
+ |    +-- Instance.puml
+ |         ...    
+ |
+ +-- README.md
+      ...
