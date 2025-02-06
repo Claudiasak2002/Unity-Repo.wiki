@@ -32,7 +32,7 @@ Person4()
 
     }
 
-    class ArrayList {
+    class Person {
 name: String
 netid: String
 hometown: String
