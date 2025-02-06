@@ -44,8 +44,9 @@ Person(...)
 
 
     
-    A <|-- B
-    A <|-- C
-    B --> D
-    C --> D
+    RestFulAPIRequest <|-- ConfigRequest
+    People --> ArrayList
+    Team --> ConfigRequest
+    People --> ConfigRequest
+    People --> Person
 ```
