@@ -1,8 +1,5 @@
-|
- +-- UML
- |    |
- |    +-- Instance.puml
- |         ...    
- |
- +-- README.md
-      ...
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
