@@ -2,7 +2,8 @@
     classDiagram
     class A{
 men
-las
+
+great
     }
     class B {
     }
