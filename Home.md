@@ -1,6 +1,6 @@
 Welcome to the Unity-Repo wiki!
 ```mermaid
-classDiagram
+graph TD;
     class User {
         - username: String
         - email: String
