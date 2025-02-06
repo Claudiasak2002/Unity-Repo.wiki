@@ -1,9 +1,8 @@
 ```mermaid
     classDiagram
-    class A {
-        +id: int
-        +name: string
-        +printInfo(): void
+    class RestFulAPIRequest {
+        requestType: String
+        buildResponse(): void
     }
     
     class B {
